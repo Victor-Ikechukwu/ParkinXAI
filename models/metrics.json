@@ -1,0 +1,227 @@
+{
+ "voice": {
+  "people": 32,
+  "people_healthy": 8,
+  "people_parkinsons": 24,
+  "samples": 195,
+  "samples_healthy": 48,
+  "samples_parkinsons": 147,
+  "cv": {
+   "sensitivity_mean": 0.7537414965986395,
+   "sensitivity_sd": 0.03384994640714212,
+   "specificity_mean": 0.5593750000000001,
+   "specificity_sd": 0.03742759213171184,
+   "auc_mean": 0.7839002267573696,
+   "auc_sd": 0.038974917530083066,
+   "folds": 4,
+   "repeats": 20
+  },
+  "test": {
+   "n": 48,
+   "healthy": 12,
+   "parkinsons": 36,
+   "tn": 2,
+   "fp": 10,
+   "fn": 7,
+   "tp": 29,
+   "sensitivity": 0.8055555555555556,
+   "specificity": 0.16666666666666666,
+   "auc": 0.7222222222222223,
+   "people": 8,
+   "people_healthy": 2
+  }
+ },
+ "spiral": {
+  "people": 28,
+  "people_healthy": 13,
+  "people_parkinsons": 15,
+  "samples": 102,
+  "samples_healthy": 51,
+  "samples_parkinsons": 51,
+  "cv": {
+   "sensitivity_mean": 0.7127450980392156,
+   "sensitivity_sd": 0.030549875393887992,
+   "specificity_mean": 0.8735294117647058,
+   "specificity_sd": 0.047818621169636075,
+   "auc_mean": 0.8588235294117649,
+   "auc_sd": 0.02230163450754934,
+   "folds": 5,
+   "repeats": 20
+  },
+  "test": {
+   "n": 27,
+   "healthy": 9,
+   "parkinsons": 18,
+   "tn": 9,
+   "fp": 0,
+   "fn": 4,
+   "tp": 14,
+   "sensitivity": 0.7777777777777778,
+   "specificity": 1.0,
+   "auc": 0.9074074074074074,
+   "people": 7,
+   "people_healthy": 3
+  },
+  "test_rejected": 1
+ },
+ "wave": {
+  "people": 28,
+  "people_healthy": 13,
+  "people_parkinsons": 15,
+  "samples": 102,
+  "samples_healthy": 51,
+  "samples_parkinsons": 51,
+  "cv": {
+   "sensitivity_mean": 0.7509803921568627,
+   "sensitivity_sd": 0.01652186230034579,
+   "specificity_mean": 0.8568627450980392,
+   "specificity_sd": 0.07045193813028111,
+   "auc_mean": 0.8609765474817379,
+   "auc_sd": 0.027680966713496655,
+   "folds": 5,
+   "repeats": 20
+  },
+  "test": {
+   "n": 27,
+   "healthy": 9,
+   "parkinsons": 18,
+   "tn": 9,
+   "fp": 0,
+   "fn": 6,
+   "tp": 12,
+   "sensitivity": 0.6666666666666666,
+   "specificity": 1.0,
+   "auc": 0.8209876543209877,
+   "people": 7,
+   "people_healthy": 3
+  },
+  "test_rejected": 0
+ },
+ "mri": {
+  "people": 98,
+  "healthy": 37,
+  "parkinsons": 61,
+  "excluded": 2,
+  "p": 0.1044776119402985,
+  "planned": {
+   "auc": 0.5725679205851619,
+   "sd": 0.03498070375168318,
+   "ci": [
+    0.48676682503918495,
+    0.686130551201672
+   ],
+   "sensitivity": 0.7032786885245902,
+   "specificity": 0.4067567567567567,
+   "by_site": [
+    0.5519540229885056,
+    0.5931818181818181
+   ],
+   "a_to_b": 0.39772727272727276,
+   "b_to_a": 0.3885057471264368
+  },
+  "extra": {
+   "auc": 0.7178020506792059,
+   "sd": 0.03008882800212049,
+   "ci": [
+    0.6298496522335424,
+    0.8340027511102404
+   ],
+   "sensitivity": 0.860655737704918,
+   "specificity": 0.4054054054054054,
+   "by_site": [
+    0.6881609195402298,
+    0.7474431818181818
+   ],
+   "a_to_b": 0.49715909090909094,
+   "b_to_a": 0.6000000000000001
+  },
+  "age_sex": {
+   "auc": 0.5342489550679207,
+   "sd": 0.025583480482076756,
+   "ci": [
+    0.43423651384535006,
+    0.6476325431034482
+   ],
+   "sensitivity": 0.55,
+   "specificity": 0.6027027027027028,
+   "by_site": [
+    0.412816091954023,
+    0.655681818181818
+   ],
+   "a_to_b": 0.33664772727272724,
+   "b_to_a": 0.3804597701149425
+  }
+ },
+ "mri_slices": {
+  "people": 100,
+  "people_healthy": 37,
+  "people_parkinsons": 63,
+  "trained_on": 75,
+  "full_scan": {
+   "auc_mean": 0.6884006734006735,
+   "auc_sd": 0.023393833744812895,
+   "sensitivity_mean": 0.6428571428571429,
+   "sensitivity_sd": 0.03860983999821804,
+   "specificity_mean": 0.6216216216216216,
+   "specificity_sd": 0.04273348189416729,
+   "ci": [
+    0.57,
+    0.78
+   ]
+  },
+  "single_slice": {
+   "auc_mean": 0.5703397612488523,
+   "auc_sd": 0.028876428211255474,
+   "sensitivity_mean": 0.6380952380952379,
+   "sensitivity_sd": 0.046979836783964266,
+   "specificity_mean": 0.44324324324324327,
+   "specificity_sd": 0.04045035012728585
+  },
+  "a_to_b": 0.47,
+  "b_to_a": 0.67,
+  "test": {
+   "people": 25,
+   "healthy": 10,
+   "parkinsons": 15,
+   "tp": 9,
+   "fn": 6,
+   "tn": 8,
+   "fp": 2,
+   "auc": 0.74,
+   "unclear": 4,
+   "clear_right": 14,
+   "clear_wrong": 7
+  },
+  "test_single": {
+   "people": 25,
+   "healthy": 10,
+   "parkinsons": 15,
+   "tp": 9,
+   "fn": 6,
+   "tn": 6,
+   "fp": 4,
+   "auc": 0.6266666666666667,
+   "unclear": 7,
+   "clear_right": 10,
+   "clear_wrong": 8
+  },
+  "C": 0.001,
+  "third_hospital": {
+   "people": 28,
+   "healthy": 14,
+   "parkinsons": 14,
+   "tp": 9,
+   "tn": 5,
+   "auc": 0.61,
+   "ci": [
+    0.39,
+    0.81
+   ],
+   "picture": {
+    "tp": 10,
+    "tn": 3,
+    "auc": 0.66
+   }
+  }
+ }
+}
