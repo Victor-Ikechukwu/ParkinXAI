@@ -19,8 +19,7 @@ On other systems: `pip install -r requirements.txt`, then `streamlit run app.py`
 
 ## Why the original app always said "Normal"
 
-This project starts from [NeuroAid](https://github.com/SrujanVN/Early-Parkinson-s-Detection-Analysis-via-xAI) by
-Rushika K Shankar, Ronith D Singh, Yashas M Samrat and Srujan V N. We ran its own prediction code on public labelled data.
+We ran its own prediction code on public labelled data.
 
 | Part | What we found |
 |---|---|
